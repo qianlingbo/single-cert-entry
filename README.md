@@ -51,20 +51,23 @@ python3 scripts/单证录入核心_v2.py \
 ## 输入文件
 
 ### IMO CREW LIST.xlsx
+
+示例列使用占位符，不包含真实船员资料。
+
 | 列 | 含义 | 示例 |
 |---|------|------|
 | No. | 序号 | 1 |
-| Family name | 英文姓名 | JIANG WENMIN |
-| (中文行) | 中文姓名 | 姜文敏 |
-| Sex | 性别 | MALE |
-| Rank | 职务 | MASTER |
-| Date of Birth | 出生日期 | 1968-06-25 |
-| Nationality | 国籍 | CHINESE |
-| Place of Birth | 出生地 | LIAONING |
-| Signed on | 登船日期 | 2025-12-17 |
-| Place Signed on | 登船地点 | NINGDE |
-| Seaman's Book No. | 海员证号 | A90464661 |
-| Passport No. | 护照号 | EB9563094 |
+| Family name | 英文姓名 | [英文姓名] |
+| (中文行) | 中文姓名 | [中文姓名] |
+| Sex | 性别 | [性别] |
+| Rank | 职务 | [职务] |
+| Date of Birth | 出生日期 | [出生日期] |
+| Nationality | 国籍 | [国籍] |
+| Place of Birth | 出生地 | [出生地] |
+| Signed on | 登船日期 | [登船日期] |
+| Place Signed on | 登船地点 | [登船地点] |
+| Seaman's Book No. | 海员证号 | [海员证号] |
+| Passport No. | 护照号 | [护照号] |
 
 ### PORT OF CALL.xlsx
 | 列 | 含义 | 示例 |
